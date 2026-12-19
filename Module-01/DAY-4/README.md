@@ -22,25 +22,39 @@ b)	Call the 'calculateArea' method on the 'rectangle' object
 
 ## PROGRAM:
  ```
-/*
 Program to implement a User Defined Method using Java
-Developed by: 
-RegisterNumber:  
-*/
+Developed by: T. Hudaifa Mahzumia 
+RegisterNumber: 212224040119
+
 ```
 
 ## Sourcecode.java:
 
+```
+import java.util.*;
+public class Area {
+        double calculateArea()
+    {
+        double radius,cirarea;
+        Scanner sc=new Scanner(System.in);
+        radius=sc.nextDouble();
+        cirarea=3.14*radius*radius;
+        return cirarea;
+    }
+        public static void main(String[] args) {
+       Area obj=new Area();
+       double area=obj.calculateArea();
+       System.out.println("Area of Circle is "+area);
+    }
+}
 
 
-
-
-
+```
 
 ## OUTPUT:
+<img width="855" height="356" alt="image" src="https://github.com/user-attachments/assets/c09de51b-d272-4d58-aee5-624d3a7af126" />
 
 
 
 ## RESULT:
 Thus, the Java program to print area of rectangle by defining instance method and local variable value as 10,20 was created successfully.
-
