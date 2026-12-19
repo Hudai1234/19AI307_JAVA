@@ -22,23 +22,38 @@ b)	If the condition is false, print "false" using the 'print' method of 'System.
 
 ## PROGRAM:
  ```
-/*
+
 Program to implement a variable and operators using Java
-Developed by: 
-RegisterNumber:  
-*/
+Developed by: T. Hudaifa Mahzumia
+RegisterNumber:  212224040119
+
+```
+## Sourcecode.java:
 ```
 
-## Sourcecode.java:
+import java.util.*;
+public class Demo{
+    public static void main(String[] args)
+    {
+        Scanner input  = new Scanner(System.in);
+        int a = input.nextInt();
+        int b = input.nextInt();
+        if(a <  50 && a <  b)
+        {
+            System.out.print("true");
+        }
+        else
+        {
+            System.out.print("false");
+        }
+    }
+}
 
-
-
-
-
-
+```
 
 ## OUTPUT:
 
+<img width="400" height="262" alt="image" src="https://github.com/user-attachments/assets/45b1156b-8a04-49d3-8192-afc145e27093" />
 
 
 ## RESULT:
